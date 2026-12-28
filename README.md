@@ -18,3 +18,7 @@ Run the tests from the repository root:
 ```sh
 python3 -m unittest discover -s tests -v
 ```
+
+## Safety gate exercise
+
+This sandbox is used to verify that failing tests block merges when the CI check is required, and to compare GitHub connector and owner-session merge behavior. It is not a production authorization boundary.
